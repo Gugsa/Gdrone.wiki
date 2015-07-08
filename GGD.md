@@ -33,29 +33,26 @@ No-Levels
 
 
 ## MVP Milestones
-### Week 1 (7/7 - 7/11/2014)
+### Week 3 (7/7 - 7/11/2014)
 * Implement platformer physics
   * Add gravity to all entities/objects
   * Entity movement
     * -----
 * Control scheme for player
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 4 (7/14 - 7/18/2014) - _finishing a playable build_
 * Implement gameover scene
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
 
-### Week 3 (7/21 - 7/25/2014)
+### Week 5 (7/21 - 7/25/2014)
 * Finish and polish rewind implementation
 * Get the game mechanism work efficiently  
 * Playtest often!!	
 * Save user data - (how many circles collected)
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 6 (7/28 - 8/1/2014) - _finishing core gameplay_
 * Set life bar and score labels
-* Refine control scheme
 
-### Week 5 (8/4 - 8/8/2014)
+### Week 7 (8/4 - 8/8/2014)
 * Determine what other polish is needed
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
@@ -63,4 +60,3 @@ No-Levels
 * Integrate analytics
 * Screenshots
 * Write game description for App store
-* Play around with Apportable to see if Android release is feasible
