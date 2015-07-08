@@ -1,45 +1,35 @@
 ## Game Design
 ### Objective
-Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
+Swipe circles falling down from the top of the screen to the matching rectangle color. You’ll have three lives and watch out for the spikes in the circles and rectangle. 
 
 ### Gameplay Mechanics
-The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
-
-The player can rewind time (all the way to the start of the level). In early levels rewind can be used to undo mistakes. In later levels the game will introduce objects that are do not rewind. An example of this would be a key at the bottom of a pit the player cannot jump out of. The play jumps down to retrieve the key and then rewinds time -- the key will come back to the top of the pit with the player. This will allow for more variation in level creation.
+The game uses a real time platform. A player has to swipe incoming objects to the right rectangles based on their colors. 
+The player gets 3 lives per game.
 
 ### Level Design
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
-
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
-
+No-Levels 
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
-* Level Select
+* Main Scene (Contains play button, score and high scores)
 * Gameplay
+* Gameover
 
 ### Controls/Input
 * Swipe based controls
-  * Swipe left/right to move left/right
-  * Swipe up to jump
-  * Tap to cancel movement
-  * When near ladder, swipe up/down to climb
-  * Tap and hold to rewind time
+  * Swipe the circle towards the right rectangle with matching colors.
 
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * Level Select
   * Gameplay
+  * Gameover
 * Nodes/Sprites
   * Entity (abstract superclass)
-    * Player
-    * Enemy
+    * ------
   * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+    * Circles
+    * Rectangles
 
 
 ## MVP Milestones
@@ -47,27 +37,25 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
 * Implement platformer physics
   * Add gravity to all entities/objects
   * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
+    * -----
 * Control scheme for player
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* Implement keys and gates
+* Implement gameover scene
 * Rewind implementation -- get started on this ASAP!!
   * Start implementing objects immune to rewind
 
 ### Week 3 (7/21 - 7/25/2014)
 * Finish and polish rewind implementation
-* Level design -- playtest often!!
-* Save user data -- how many bacon collected in each level
+* Get the game mechanism work efficiently  
+* Playtest often!!	
+* Save user data - (how many circles collected)
 
 ### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* Refine levels -- playtest even more often!!
+* Set life bar and score labels
 * Refine control scheme
 
 ### Week 5 (8/4 - 8/8/2014)
-* Level select scene
 * Determine what other polish is needed
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
