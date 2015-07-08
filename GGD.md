@@ -55,7 +55,7 @@ No-Levels
 ### Week 7 (8/4 - 8/8/2014)
 * Determine what other polish is needed
 
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
+### Week 8 (8/11 - 8/15/2014) - _finishing the polish_
 * Work on rewinding particle effects
 * Integrate analytics
 * Screenshots
