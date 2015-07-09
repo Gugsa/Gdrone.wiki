@@ -67,4 +67,4 @@ No-Levels
 * Publish
 
 
-![Game Picture](https://drive.google.com/open?id=0B8wl63vC5qZXU2NmM0dlend3WkE)
+![Game Picture](https://drive.google.com/file/d/0B8wl63vC5qZXU2NmM0dlend3WkE/view?usp=sharing)
