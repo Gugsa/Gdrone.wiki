@@ -1,3 +1,4 @@
+![Game Design](https://drive.google.com/file/d/0B8wl63vC5qZXYjZEMGM2alBveUU/view?usp=sharing)
 ## Game Design
 ### Objective
 My game concept includes 4 static small rectangles with the colors green, yellow, red and blue. Also circles with the colors green, yellow, red and blue. The circles are random objects coming down from the top of the screen and the playable game is to swipe the circles with the matching rectangle.
@@ -65,6 +66,3 @@ No-Levels
 * Write game description for App store
 * Check if I can post my game for Android phones
 * Publish
-
-
-![Game Picture](https://drive.google.com/file/d/0B8wl63vC5qZXU2NmM0dlend3WkE/view?usp=sharing)
