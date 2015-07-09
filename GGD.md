@@ -1,10 +1,12 @@
 ## Game Design
 ### Objective
-Swipe circles falling down from the top of the screen to the matching rectangle color. You’ll have three lives and watch out for the spikes in the circles and rectangle. 
+My game concept includes 4 static small rectangles with the colors green, yellow, red and blue. Also circles with the colors green, yellow, red and blue. The circles are random objects coming down from the top of the screen and the playable game is to swipe the circles with the matching rectangle.
 
 ### Gameplay Mechanics
-The game uses a real time platform. A player has to swipe incoming objects to the right rectangles based on their colors. 
-The player gets 3 lives per game.
+
+*The game uses a real time platform. 
+*A player has to swipe incoming objects to the right rectangles based on their colors. 
+*The player gets 3 lives per game.
 
 ### Level Design
 No-Levels 
@@ -17,7 +19,7 @@ No-Levels
 
 ### Controls/Input
 * Swipe based controls
-  * Swipe the circle towards the right rectangle with matching colors.
+* Swipe the circle towards the right rectangle with matching colors.
 
 ### Classes/CCBs
 * Scenes
@@ -34,29 +36,32 @@ No-Levels
 
 ## MVP Milestones
 ### Week 3 (7/7 - 7/11/2014)
-* Implement platformer physics
   * Add gravity to all entities/objects
-  * Entity movement
-    * -----
-* Control scheme for player
+  * Get the circles fall down randomly
 
 ### Week 4 (7/14 - 7/18/2014) - _finishing a playable build_
-* Implement gameover scene
+*Set up the control scheme so that the game is playable
+*I'm going to finish implementing the mechanism to allow me to swipe the circles
+*Implement gameover scene
 
 ### Week 5 (7/21 - 7/25/2014)
-* Finish and polish rewind implementation
 * Get the game mechanism work efficiently  
 * Playtest often!!	
-* Save user data - (how many circles collected)
+
 
 ### Week 6 (7/28 - 8/1/2014) - _finishing core gameplay_
 * Set life bar and score labels
+* Add random spikes to make the game harder
+* Save user data - (how many circles collected)/ High Score
+* Play test
 
-### Week 7 (8/4 - 8/8/2014)
+### Week 7 (8/3 - 8/7/2014)
+* I'm going to miss this week because I have a community soccer tournament in Minneapolis, but I will be working on it by my own.
+* Play test with friends and families 
 * Determine what other polish is needed
 
 ### Week 8 (8/11 - 8/15/2014) - _finishing the polish_
-* Work on rewinding particle effects
-* Integrate analytics
-* Screenshots
+* Make sure the game is working correctly
 * Write game description for App store
+* Check if I can post my game for Android phones
+* Publish
