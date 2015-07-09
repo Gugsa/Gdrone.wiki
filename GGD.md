@@ -1,4 +1,4 @@
-[Game Design](https://drive.google.com/open?id=0B8wl63vC5qZXYjZEMGM2alBveUU)
+[Game Design Image](https://drive.google.com/open?id=0B8wl63vC5qZXYjZEMGM2alBveUU)
 
 ## Game Design
 ### Objective
