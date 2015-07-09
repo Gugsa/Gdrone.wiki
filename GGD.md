@@ -65,3 +65,5 @@ No-Levels
 * Write game description for App store
 * Check if I can post my game for Android phones
 * Publish
+
+/Users/G1G/Desktop/Game Design 2.png
