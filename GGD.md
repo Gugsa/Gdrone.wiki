@@ -37,32 +37,32 @@ No-Levels
 
 
 ## MVP Milestones
-### Week 3 (7/7 - 7/11/2014)
+### Week 3 (7/6 - 7/10/2014)
   * Add gravity to all entities/objects
   * Get the circles fall down randomly
 
-### Week 4 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 4 (7/13 - 7/17/2014) - _finishing a playable build_
 * Set up the control scheme so that the game is playable
 * I'm going to finish implementing the mechanism to allow me to swipe the circles
 * Implement gameover scene
 
-### Week 5 (7/21 - 7/25/2014)
+### Week 5 (7/20 - 7/24/2014)
 * Get the game mechanism work efficiently  
 * Playtest often!!	
 
 
-### Week 6 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 6 (7/27 - 7/31/2014) - _finishing core gameplay_
 * Set life bar and score labels
 * Add random spikes to make the game harder
 * Save user data - (how many circles collected)/ High Score
 * Play test
 
-### Week 7 (8/3 - 8/7/2014)
+### Week 7 (8/2 - 8/6/2014)
 * I'm going to miss this week because I have a community soccer tournament in Minneapolis, but I will be working on it by my own.
 * Play test with friends and families 
 * Determine what other polish is needed
 
-### Week 8 (8/11 - 8/15/2014) - _finishing the polish_
+### Week 8 (8/10 - 8/14/2014) - _finishing the polish_
 * Make sure the game is working correctly
 * Write game description for App store
 * Check if I can post my game for Android phones
