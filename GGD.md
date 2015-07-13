@@ -42,9 +42,9 @@ No-Levels
   * Get the circles fall down randomly
 
 ### Week 4 (7/14 - 7/18/2014) - _finishing a playable build_
-*Set up the control scheme so that the game is playable
-*I'm going to finish implementing the mechanism to allow me to swipe the circles
-*Implement gameover scene
+* Set up the control scheme so that the game is playable
+* I'm going to finish implementing the mechanism to allow me to swipe the circles
+* Implement gameover scene
 
 ### Week 5 (7/21 - 7/25/2014)
 * Get the game mechanism work efficiently  
