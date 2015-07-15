@@ -1,4 +1,4 @@
-![Game Design ](https://raw.githubusercontent.com/Gugsa/Gdrone/master/Gdrone.spritebuilder/Images/Game%20Design.png)
+![Game Design ](https://raw.githubusercontent.com/Gugsa/Gdrone/master/Gdrone.spritebuilder/Assets/Game%20Design.png)
 
 ## Game Design
 ### Objective
