@@ -6,12 +6,12 @@ My game concept includes 4 static small rectangles with the colors green, yellow
 
 ### Gameplay Mechanics
 
-*The game uses a real time platform. 
-*A player has to swipe incoming objects to the right rectangles based on their colors. 
-*The player gets 3 lives per game.
+* The game uses a real time platform. 
+* A player has to swipe incoming objects to the right rectangles based on their colors. 
+* The player gets 3 lives per game.
 
 ### Level Design
-No-Levels 
+* No-Levels 
 
 ## Technical
 ### Scenes
@@ -44,9 +44,10 @@ No-Levels
 ### Week 4 (7/13 - 7/17/2014) - _finishing a playable build_
 * Set up the control scheme so that the game is playable
 * I'm going to finish implementing the mechanism to allow me to swipe the circles
-* Implement gameover scene
+* Implement gameover scene!
 
 ### Week 5 (7/20 - 7/24/2014)
+* Finish gameover scene
 * Get the game mechanism work efficiently  
 * Playtest often!!	
 
