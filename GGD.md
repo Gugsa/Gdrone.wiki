@@ -1,4 +1,4 @@
-[Game Design Image](https://drive.google.com/open?id=0B8wl63vC5qZXYjZEMGM2alBveUU)
+![Game Design ](https://raw.githubusercontent.com/Gugsa/Gdrone/master/Gdrone.spritebuilder/Images/Game%20Design.png)
 
 ## Game Design
 ### Objective
