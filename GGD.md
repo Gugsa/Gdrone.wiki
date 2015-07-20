@@ -59,11 +59,12 @@ My game concept includes 4 static small rectangles with the colors green, yellow
 * Play test
 
 ### Week 7 (8/2 - 8/6/2014)
-* I'm going to miss this week because I have a community soccer tournament in Minneapolis, but I will be working on it by my own.
+* I'm going to miss this week because I have a community soccer tournament in Minneapolis, but I will be working on my game by my own.
+* I will try to make my game attractive by adding animations and try to change my circles with some kind of Characters.
 * Play test with friends and families 
 * Determine what other polish is needed
 
-### Week 8 (8/10 - 8/14/2014) - _finishing the polish_
+### Week 8 (8/11 - 8/14/2014) - _finishing the polish_
 * Make sure the game is working correctly
 * Write game description for App store
 * Check if I can post my game for Android phones
