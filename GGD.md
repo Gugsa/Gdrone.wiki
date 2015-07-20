@@ -38,15 +38,15 @@ My game concept includes 4 static small rectangles with the colors green, yellow
 
 ## MVP Milestones
 ### Week 3 (7/6 - 7/10/2014)
-  * Add gravity to all entities/objects
-  * Get the circles fall down randomly
+  * Setup Mainscene
 
 ### Week 4 (7/13 - 7/17/2014) - _finishing a playable build_
-* Set up the control scheme so that the game is playable
-* I'm going to finish implementing the mechanism to allow me to swipe the circles
-* Implement gameover scene!
+* Add gravity to all entities/objects
+* Get the circles fall down randomly
 
 ### Week 5 (7/20 - 7/24/2014)
+* Set up the control scheme so that the game is playable
+* I'm going to finish implementing the mechanism to allow me to swipe the circles
 * Finish gameover scene
 * Get the game mechanism work efficiently  
 * Playtest often!!	
